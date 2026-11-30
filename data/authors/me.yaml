@@ -2,15 +2,17 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Xu Runzhou
+  display: Xu Runzhou
+  徐润州
+  ريان شيو الصيني
   given: Runzhou
   family: Xu
-  alternate: '徐润州 ريان شيو الصيني'  # Example: 王伟
+  alternate: ''  # Example: 王伟
   pronunciation: ''  # Example: Wáng Wěi
   pronouns: he/him
 postnominals:
 status:
-  icon: "☕️"
+  icon: ""
 role: PhD candidate
 bio: 
   Xu Runzhou is a PhD candidate at Sinology, Ludwig-Maximilians-Universität München. Hstudy how floods, ritual, and engineering shaped the ways people governed rivers in China and its vicinity.
