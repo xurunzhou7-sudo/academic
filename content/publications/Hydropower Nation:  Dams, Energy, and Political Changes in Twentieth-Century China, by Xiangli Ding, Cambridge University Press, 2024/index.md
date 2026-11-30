@@ -3,7 +3,6 @@ title: "Hydropower Nation:
 Dams, Energy, and Political Changes in Twentieth-Century China, by Xiangli Ding, Cambridge University Press, 2024."
 authors:
   - me
-date: "2025"
 publication_types: ["book-review"]
 featured: true
 
