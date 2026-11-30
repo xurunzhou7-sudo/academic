@@ -26,6 +26,12 @@ cascade:
       path: /slides/**
       kind: page
     outputs: [HTML, present]
+  - target:
+      path: '{/blog,/blog/**,/events,/events/**,/projects,/projects/**,/courses,/courses/**}'
+    build:
+      list: never
+      render: never
+      publishResources: false
 
 ############################
 ## ADVANCED

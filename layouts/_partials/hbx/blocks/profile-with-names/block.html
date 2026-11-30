@@ -1,0 +1,4 @@
+{{- $biography := partial "hbx/blocks/resume-biography-3/block.html" . -}}
+{{- $names := partial "hbx/blocks/profile-with-names/names.html" .wcBlock.content.names -}}
+{{- /* The first heading belongs to the profile; keep the standard biography and author data. */ -}}
+{{- replace $biography "</h1>" (printf "</h1>%s" $names) 1 | safeHTML -}}

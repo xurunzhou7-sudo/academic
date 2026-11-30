@@ -6,28 +6,35 @@ type: landing
 design:
   spacing: '5rem'
 
-# Note: `username` refers to the user's folder name in `content/authors/`
-
-# Page sections
 sections:
-  - block: resume-experience
+  - block: collection
+    id: essays
     content:
-      username: me
+      title: Essays
+      filters:
+        folders: [essays]
     design:
-      # Hugo date format
-      date_format: 'January 2006'
-      # Education or Experience section first?
-      is_education_first: false
-  - block: resume-skills
+      view: article-grid
+      columns: 2
+  - block: collection
+    id: pictures
     content:
-      title: Skills & Hobbies
-      username: me
-  - block: resume-awards
+      title: Pictures
+      filters:
+        folders: [pictures]
+    design:
+      view: article-grid
+      columns: 3
+      show_date: false
+      show_read_time: false
+  - block: collection
+    id: conferences
     content:
-      title: Awards
-      username: me
-  - block: resume-languages
-    content:
-      title: Languages
-      username: me
+      title: Conferences
+      filters:
+        folders: [conferences]
+    design:
+      view: article-grid
+      columns: 2
+      show_read_time: false
 ---
