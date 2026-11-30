@@ -37,7 +37,7 @@ sections:
     content:
       title: 'My Research'
       subtitle: ''
-      text: Rivers, ritual& governance
+      text: 'Rivers, ritual& governance
     
 My dissertation, Gods of the Levees, follows disasters, river god worship, and the decentralization of river management along the lower Yellow River from 1750 to 1900. It examines who governed the Yellow River in Qing China. I trace the Qianlong emperor’s efforts to coordinate river management across the basin by standardizing state rituals for the River God. After the Yellow River changed course in 1855, provincial officials drew on local networks to carry out flood-control works. Duties they initially took on in response to flooding gradually became a regular part of provincial administration. By examining the dynamic interplay between environmental uncertainty and human activities, I demonstrate how the agency of the Yellow River interacted with other factors to drive the river managerial transformation from centralization to decentralization.
 
@@ -45,7 +45,7 @@ I trace how floods and shifting channels changed Qing river conservancy, how cou
 
 Meanwhile, concerning the process of centralizing river management, I study how the Qing court brought diverse river god traditions into a state sacrificial system. On the topic of religion, apart from focusing on the Chinese popular culture of river god cults, I also pay attention to Taiwanese Buddhism and explore how Buddhist organizations like Tzu Chi integrate the Chinese Buddhist legacy with the contemporary politics in Taiwan.
 
-“In a past life, I might have been a peasant.”
+“In a past life, I might have been a peasant.”'
         
     design:
       columns: '1'
