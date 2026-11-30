@@ -21,7 +21,7 @@ sections:
         education: ''
         interests: ''
     design:
-       background:
+      background:
         image:
           filename: river-background.jpg
           size: cover
