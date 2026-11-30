@@ -1,1 +1,16 @@
+#section-profile-with-names a[href$="/uploads/resume.pdf"] {
+  background: rgba(25, 25, 25, 0.60);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
 
+#section-profile-with-names a[href$="/uploads/resume.pdf"]:hover {
+  background: rgba(25, 25, 25, 0.80);
+}
+
+#section-profile-with-names a[href$="/uploads/resume.pdf"]:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
