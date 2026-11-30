@@ -3,7 +3,6 @@ title: "Should the “Natural” and “Unnatural” Be A Dyad?
 Ruth Mostern, The Yellow River: A Natural and Unnatural History, New Haven: Yale University Press, 2021. 376 pp. $35.00 Hardcover, $35.00 E-book."
 authors:
   - me
-date: "2025"
 publication_types: ["book-review"]
 featured: true
 ---
