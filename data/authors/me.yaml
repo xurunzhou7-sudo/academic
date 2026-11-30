@@ -2,10 +2,10 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: "Xu Runzhou · 徐润州 · الصيني ريان شيو "
+  display: "Xu Runzhou"
   given: Runzhou
   family: Xu
-  alternate: ''  # Example: 王伟
+  alternate: '徐润州 · ريان شيو الصيني'  # Example: 王伟
   pronunciation: ''  # Example: Wáng Wěi
   pronouns: he/him
 postnominals:
