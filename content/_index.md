@@ -54,7 +54,7 @@ sections:
   - block: collection
     id: papers
     content:
-      title: Papers
+      title: Works
       filters:
         folders:
           - publications
