@@ -7,9 +7,9 @@ publication_types: ["Bibliography"]
 featured: true
 
 publication:
-  name: "Open Access LMU"
+  name: "Open Access LMU doi: 10.5282/ubm/epub.136372"
 
-summary: 
+summary: https://epub.ub.uni-muenchen.de/136372/
 abstract: |-
   This catalogue documents rare Chinese printed books and manuscripts held by the Ludwig Maximilian University of Munich and the Deutsches Museum. It focuses on pre-modern and early modern Chinese works, including Confucian classics, historical texts, literary collections, dictionaries, Buddhist scriptures, illustrated novels, and treatises on subjects such as geography, astronomy, agriculture, and Western knowledge. Each entry provides bibliographic information—such as title, call number, extent, location, authorship or editorial details, edition, title page, colophon, supplementary material, and unique characteristics. Furthermore, the catalogue records codicological features, including the number of lines per page, the dimensions of the type area, the "fish-tail" design element, border lines, fold marks, seals, handwritten annotations, and illustrations.
 
