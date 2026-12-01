@@ -51,7 +51,7 @@ sections:
 
         Meanwhile, concerning the process of centralizing river management, I study how the Qing court brought diverse river god traditions into a state sacrificial system. On the topic of religion, apart from focusing on the Chinese popular culture of river god cults, I also pay attention to Taiwanese Buddhism and explore how Buddhist organizations like Tzu Chi integrate the Chinese Buddhist legacy with the contemporary politics in Taiwan.
 
-        “In a past life, I might have been a peasant.”
+        “If farming and teaching paid the same, I would rather be a farmer.”
         
     design:
       columns: '1'
